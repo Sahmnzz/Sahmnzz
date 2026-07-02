@@ -1,0 +1,203 @@
+body{
+background-color:#8B0000;
+margin: 20px;
+}
+#menu {
+background-color: 	#A52A2A;
+width: 300px;
+height: 1600px;
+text-align: center;
+box-shadow: 5px 5px rgba(0, 0, 0, 0.3);
+margin-top: -30px;
+}
+ .logo {
+    margin-top: 70px;
+   border-radius: 100px;
+   border: double #FA8072 ;
+box-shadow: 5px 5px rgba(0, 0, 0, 0.3);
+ }
+
+ h1, h2{
+   font-size: 1.9rem;
+   font-family: "Limelight", sans-serif;
+   color: #FA8072;
+   text-shadow: 5px 5px rgba(0, 0, 0, 0.3);
+}
+
+
+
+.links1 {
+text-decoration: none;
+color: aliceblue;
+font-size: 1.5rem;
+font-family: "Limelight", sans-serif;
+display: flex;
+flex-direction: column;
+padding:1rem 0;
+text-shadow: 5px 5px rgba(0, 0, 0, 0.3);
+transition:all 0.7s ease;
+}
+
+
+.links1:hover {
+background-color:#440000 ;
+color: #f7f7f7;
+font-size: 1.6rem;
+font-weight: bold;
+
+}
+
+header {
+float: left;
+}
+#info01 {
+background-color: #520a0a;
+margin:1rem 1rem 0.5rem 21rem;
+padding: 1rem;
+border-radius: 0.5rem;
+box-shadow: 5px 5px rgba(0, 0, 0, 0.3);
+font-family: "Limelight", sans-serif;
+text-decoration: none;
+color: rgb(228, 77, 77);
+font-size: 1.0rem;
+
+
+}
+
+#info02 {
+background-color: #520a0a;
+margin:1rem 1rem 0.5rem 1rem;
+padding: 1rem;
+border-radius: 0.5rem;
+box-shadow: 5px 5px rgba(0, 0, 0, 0.3);
+font-family: "Limelight", sans-serif;
+text-decoration: none;
+color: rgb(228, 77, 77);
+font-size: 1.0rem;
+width: 500px; height: 200px;
+
+}
+#info03 {
+background-color: #520a0a;
+margin:1rem 1rem 0.5rem 1rem;
+padding: 1rem;
+border-radius: 0.5rem;
+box-shadow: 5px 5px rgba(0, 0, 0, 0.3);
+font-family: "Limelight", sans-serif;
+text-decoration: none;
+color: rgb(228, 77, 77);
+font-size: 1.0rem;
+width: 500px; height: 200px;
+
+}
+#info04 {
+background-color: #520a0a;
+margin:1rem 1rem 0.5rem 1rem;
+padding: 1rem;
+border-radius: 0.5rem;
+box-shadow: 5px 5px rgba(0, 0, 0, 0.3);
+font-family: "Limelight", sans-serif;
+text-decoration: none;
+color: rgb(228, 77, 77);
+font-size: 1.0rem;
+width: 500px; height: 200px;
+
+}
+
+#info05 {
+background-color: #520a0a;
+margin:1rem 1rem 0.5rem 1rem;
+padding: 1rem;
+border-radius: 0.5rem;
+box-shadow: 5px 5px rgba(0, 0, 0, 0.3);
+font-family: "Limelight", sans-serif;
+text-decoration: none;
+color: rgb(228, 77, 77);
+font-size: 1.0rem;
+width: 500px; height: 200px;
+
+}
+#info06 {
+background-color: #520a0a;
+margin:1rem 1rem 0.5rem 1rem;
+padding: 1rem;
+border-radius: 0.5rem;
+box-shadow: 5px 5px rgba(0, 0, 0, 0.3);
+font-family: "Limelight", sans-serif;
+text-decoration: none;
+color: rgb(228, 77, 77);
+font-size: 1.0rem;
+width: 500px; height: 200px;
+
+}
+#info07 {
+background-color: #520a0a;
+margin:1rem 1rem 0.5rem 1rem;
+padding: 1rem;
+border-radius: 0.5rem;
+box-shadow: 5px 5px rgba(0, 0, 0, 0.3);
+font-family: "Limelight", sans-serif;
+text-decoration: none;
+color: rgb(228, 77, 77);
+font-size: 1.0rem;
+width: 500px; height: 200px;
+
+}
+#info08 {
+background-color: #520a0a;
+margin:1rem 1rem 0.5rem 1rem;
+padding: 1rem;
+border-radius: 0.5rem;
+box-shadow: 5px 5px rgba(0, 0, 0, 0.3);
+font-family: "Limelight", sans-serif;
+text-decoration: none;
+color: rgb(228, 77, 77);
+font-size: 1.0rem;
+width: 500px; height: 200px;
+
+}
+#info09 {
+
+font-family: "Limelight", sans-serif;
+text-decoration: none;
+color: rgb(255, 255, 255);
+font-size: 1.0rem;
+display: flex;
+justify-content: center;
+}
+
+
+
+
+
+
+
+
+ #conteudo {
+
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+
+
+
+
+ }
+
+ footer {
+background-color: #520a0a;
+color: #a13030;
+font-size: 1.6rem;
+font-family: "Limelight", sans-serif;
+text-align: center;
+clear: both;
+padding: 0.3rem
+}
+
+#midias {
+display: flex;
+justify-content: center;
+margin-top: 1rem;
+
+
+}
